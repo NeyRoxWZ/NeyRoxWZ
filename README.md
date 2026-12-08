@@ -9,21 +9,11 @@ I believe useful software should be accessible to everyone.
 
 ## Latest releases
 
-| Project | Description | Platform |
-| :--- | :--- | :--- |
-| [**FolderHop**](https://github.com/NeyRoxWZ/FolderHop) | A smarter way to navigate macOS Open and Save dialogs. Jump straight to the folder you need. | macOS |
-| [**Traverse**](https://github.com/NeyRoxWZ/traverse) | Share your mouse, keyboard, clipboard, and files across multiple computers. | macOS & Windows |
-
-## What's next
-
-### MacTendly
-
-![Status](https://img.shields.io/badge/Status-In%20Development-orange?style=flat-square)
-
-A **100% free and open-source alternative to CleanMyMac**.
-
-Built to make Mac maintenance accessible to everyone,
-without subscriptions or paywalls.
+| Project | Description | Platform | Release |
+| :--- | :--- | :--- | :--- |
+| [**MacTendly**](https://github.com/NeyRoxWZ/MacTendly) | Review Mac storage, find duplicates, and check system health. | macOS | [v0.8.1](https://github.com/NeyRoxWZ/MacTendly/releases/tag/v0.8.1) |
+| [**Traverse**](https://github.com/NeyRoxWZ/traverse) | Share your mouse, keyboard, clipboard, and files across multiple computers. | macOS & Windows | [Latest release](https://github.com/NeyRoxWZ/traverse/releases/latest) |
+| [**FolderHop**](https://github.com/NeyRoxWZ/FolderHop) | Jump to the right folder from macOS Open and Save dialogs. | macOS | [Latest release](https://github.com/NeyRoxWZ/FolderHop/releases/latest) |
 
 ## Tech stack
 
